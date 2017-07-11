@@ -35,3 +35,11 @@ To Do
 * http://snapper.io/
 
 Script all of the above.
+
+# Sources
+
+~Arch Wiki Installation Guide - https://wiki.archlinux.org/index.php/installation_guide
+https://wiki.archlinux.org/index.php/Dell_XPS_15
+https://wiki.archlinux.org/index.php/Dell_XPS_15_(9550)
+https://github.com/MatMoul/archfi
+https://github.com/helmuthdu/aui
