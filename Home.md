@@ -38,8 +38,10 @@ Script all of the above.
 
 # Sources
 
-~Arch Wiki: Installation Guide - https://wiki.archlinux.org/index.php/installation_guide
-Arch Wiki: Dual Booting - https://wiki.archlinux.org/index.php/Dual_boot_with_Windows
+~Arch Wiki; Installation Guide - https://wiki.archlinux.org/index.php/installation_guide
+Arch Wiki; Dual Booting - https://wiki.archlinux.org/index.php/Dual_boot_with_Windows
+Arch Wiki; Disk Encryption Reference - https://wiki.archlinux.org/index.php/disk_encryption
+Arch Wiki; Disk Encryption HowTo - https://wiki.archlinux.org/index.php/Dm-crypt/Encrypting_an_entire_system
 https://wiki.archlinux.org/index.php/Dell_XPS_15
 https://wiki.archlinux.org/index.php/Dell_XPS_15_(9550)
 https://github.com/MatMoul/archfi
