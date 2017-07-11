@@ -1,18 +1,23 @@
-### Arch Install
+## Arch Install
 
-Set keymap to UK. Check if this is not permanent - https://wiki.archlinux.org/index.php/Keyboard_configuration_in_console
+### Set keymap to UK.
+
+Check if this is not permanent - https://wiki.archlinux.org/index.php/Keyboard_configuration_in_console
 
     loadkeys uk
 
-Setup NTP, set timezone and confirm time correct
+### Setup NTP, set timezone and confirm time correct
 
     timedatectl set-ntp true
     timedatectl set-timezone Europe/London
     timedatectl status
 
+### Configure Disk Encryption
+
+Based on https://wiki.archlinux.org/index.php/Dm-crypt/Encrypting_an_entire_system#Btrfs_subvolumes_with_swap
+
 To Do
 
-* Encrypted Disk
 * Dual Boot Windows 10
 * i3 Gaps
 * i3 Key Mapping
