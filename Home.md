@@ -19,6 +19,8 @@ Check if this is not permanent - https://wiki.archlinux.org/index.php/Keyboard_c
 Based on https://wiki.archlinux.org/index.php/Dm-crypt/Encrypting_an_entire_system#Btrfs_subvolumes_with_swap
 
 Create / & swap partitions (EFI already exists as we are dual booting).
+Formatting LUKS partitions
+cryptsetup -s 512 luksFormat /dev/sda1 ----Confirm keysize
 
 ## To Do
 
