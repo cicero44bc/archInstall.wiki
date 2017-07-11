@@ -1,5 +1,7 @@
 ## Arch Install
 
+Backup EFI partition / whole system.
+
 ### Set keymap to UK.
 
 Check if this is not permanent - https://wiki.archlinux.org/index.php/Keyboard_configuration_in_console
@@ -15,6 +17,8 @@ Check if this is not permanent - https://wiki.archlinux.org/index.php/Keyboard_c
 ### Configure Disk Encryption
 
 Based on https://wiki.archlinux.org/index.php/Dm-crypt/Encrypting_an_entire_system#Btrfs_subvolumes_with_swap
+
+Create / & swap partitions (EFI already exists as we are dual booting).
 
 To Do
 
