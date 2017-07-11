@@ -1,4 +1,4 @@
-Arch Install
+### Arch Install
 
 Set keymap to UK. Check if this is not permanent - https://wiki.archlinux.org/index.php/Keyboard_configuration_in_console
 
