@@ -39,7 +39,7 @@ To Do
 
 Script all of the above.
 
-# Sources
+### Sources
 
 * ~Arch Wiki; Installation Guide - https://wiki.archlinux.org/index.php/installation_guide
 * Arch Wiki; Dual Booting - https://wiki.archlinux.org/index.php/Dual_boot_with_Windows
