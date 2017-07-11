@@ -20,7 +20,7 @@ Based on https://wiki.archlinux.org/index.php/Dm-crypt/Encrypting_an_entire_syst
 
 Create / & swap partitions (EFI already exists as we are dual booting).
 
-To Do
+## To Do
 
 * Dual Boot Windows 10
 * i3 Gaps
