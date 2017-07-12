@@ -18,12 +18,24 @@ Check if this is not permanent - https://wiki.archlinux.org/index.php/Keyboard_c
 
 Based on https://wiki.archlinux.org/index.php/Dm-crypt/Encrypting_an_entire_system#Btrfs_subvolumes_with_swap
 
-Create / & swap partitions (EFI already exists as we are dual booting).
-Formatting LUKS partitions
-cryptsetup -s 512 luksFormat /dev/sda1 ----Confirm keysize
+### Create / & swap partitions (EFI already exists as we are dual booting).
+
+Do via preferred partitioning app.
+
+### Formatting LUKS partitions
+cryptsetup -s 512 luksFormat /dev/device ----Confirm keysize. This is for the / partition only, not swap.
+cryptsetup luksDump /dev/device to check everything is ok.
+
+### Unlocking/Mapping LUKS partitions with the device mapper
+
+### Backup using cryptsetup
+Cryptsetup's luksHeaderBackup action stores a binary backup of the LUKS header and keyslot area:
+# cryptsetup luksHeaderBackup /dev/<device> --header-backup-file /mnt/<backup>/<file>.img
+where <device> is the partition containing the LUKS volume.
 
 ## To Do
 
+* Backup cryptheader - https://wiki.archlinux.org/index.php/Dm-crypt/Device_encryption#Backup_and_restore
 * Dual Boot Windows 10
 * i3 Gaps
 * i3 Key Mapping - look for inspiration
