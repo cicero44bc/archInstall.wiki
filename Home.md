@@ -69,7 +69,7 @@ The Btrfs default blocksize is 16KB. To use a larger blocksize for data/metadata
 * All from https://wiki.archlinux.org/index.php/Dell_XPS_15_(9550)
 * http://snapper.io/
 * Take a recovery image, encrypt it - store locally? Store on remote server and set clonezilla as boot option?
-* Another password protected nix part to allow for recovery?
+* Another password protected nix part to allow for recovery? - Use snapper
 * Install ntfs-3g - Desirable added feature set.
 
 Script all of the above.
