@@ -26,7 +26,7 @@ cryptsetup -s 512 luksFormat /dev/sda1 ----Confirm keysize
 
 * Dual Boot Windows 10
 * i3 Gaps
-* i3 Key Mapping
+* i3 Key Mapping - look for inspiration
 * * Map keys two buttons for DPI multiplier - make things bigger and smaller on screen as required.
 * * Highlight current window - Opaque and rest semi transparent? Border possible somehow?
 * i3 Top bar
