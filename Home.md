@@ -45,6 +45,8 @@ The Btrfs default blocksize is 16KB. To use a larger blocksize for data/metadata
 
 --- Confirm if 16k is enough, format returns message about 'skinny-metadata'.
 
+### Actions re EFI - TBC
+
 ## To Do
 
 * Backup cryptheader - https://wiki.archlinux.org/index.php/Dm-crypt/Device_encryption#Backup_and_restore
