@@ -29,10 +29,21 @@ Do via preferred partitioning app.
 
 ### Unlocking/Mapping LUKS partitions with the device mapper
 
+    cryptsetup open --type luks /dev/device cryptroot 
+
 ### Backup using cryptsetup
+
 Cryptsetup's luksHeaderBackup action stores a binary backup of the LUKS header and keyslot area:
     cryptsetup luksHeaderBackup /dev/<device> --header-backup-file /mnt/<backup>/<file>.img
 where <device> is the partition containing the LUKS volume.
+
+### Format mapped device
+
+The Btrfs default blocksize is 16KB. To use a larger blocksize for data/metadata, specify a value for the nodesize via the -n switch as shown in this example using 16KB blocks:
+
+    mkfs.btrfs -L cryptRoot -n 16k /dev/mapper/cryptroot
+
+--- Confirm if 16k is enough, format returns message about 'skinny-metadata'.
 
 ## To Do
 
