@@ -47,6 +47,10 @@ The Btrfs default blocksize is 16KB. To use a larger blocksize for data/metadata
 
 ### Actions re EFI - TBC
 
+### Install base packages - Confirm package list
+
+    pacstrap /mnt base
+
 ## To Do
 
 * Backup cryptheader - https://wiki.archlinux.org/index.php/Dm-crypt/Device_encryption#Backup_and_restore
