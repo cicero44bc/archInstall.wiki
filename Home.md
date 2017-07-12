@@ -23,14 +23,15 @@ Based on https://wiki.archlinux.org/index.php/Dm-crypt/Encrypting_an_entire_syst
 Do via preferred partitioning app.
 
 ### Formatting LUKS partitions
-cryptsetup -s 512 luksFormat /dev/device ----Confirm keysize. This is for the / partition only, not swap.
-cryptsetup luksDump /dev/device to check everything is ok.
+    cryptsetup -s 512 luksFormat /dev/device
+----Confirm keysize. This is for the / partition only, not swap.
+    cryptsetup luksDump /dev/device to check everything is ok.
 
 ### Unlocking/Mapping LUKS partitions with the device mapper
 
 ### Backup using cryptsetup
 Cryptsetup's luksHeaderBackup action stores a binary backup of the LUKS header and keyslot area:
-# cryptsetup luksHeaderBackup /dev/<device> --header-backup-file /mnt/<backup>/<file>.img
+    cryptsetup luksHeaderBackup /dev/<device> --header-backup-file /mnt/<backup>/<file>.img
 where <device> is the partition containing the LUKS volume.
 
 ## To Do
