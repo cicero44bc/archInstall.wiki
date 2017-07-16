@@ -77,6 +77,7 @@ The Btrfs default blocksize is 16KB. To use a larger blocksize for data/metadata
 * Take a recovery image, encrypt it - store locally? Store on remote server and set clonezilla as boot option?
 * Another password protected nix part to allow for recovery? - Use snapper
 * Install ntfs-3g - Desirable added feature set.
+* i3 VLC window on all workspaces? Like PIP but fitted?
 
 Script all of the above.
 
