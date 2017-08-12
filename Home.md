@@ -56,6 +56,7 @@ The Btrfs default blocksize is 16KB. To use a larger blocksize for data/metadata
 * Backup cryptheader - https://wiki.archlinux.org/index.php/Dm-crypt/Device_encryption#Backup_and_restore
 * Dual Boot Windows 10
 * i3 Gaps
+* Notifications like notify-send
 * i3 Key Mapping - look for inspiration
 * * Map keys two buttons for DPI multiplier - make things bigger and smaller on screen as required.
 * * Highlight current window - Opaque and rest semi transparent? Border possible somehow?
