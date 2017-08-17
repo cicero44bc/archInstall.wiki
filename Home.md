@@ -82,6 +82,8 @@ The Btrfs default blocksize is 16KB. To use a larger blocksize for data/metadata
 * Anti theft / tracking / thief ID solution
 * Is there anything like a program menu in i3?
 * Encrypted FS and plausible deniability booting into other OS?
+* IRC client? IM workspace featuring FB Messenger, WhatsApp Web.
+* Mail Client
 
 Script all of the above.
 
