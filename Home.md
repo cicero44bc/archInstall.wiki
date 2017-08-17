@@ -80,6 +80,8 @@ The Btrfs default blocksize is 16KB. To use a larger blocksize for data/metadata
 * Install ntfs-3g - Desirable added feature set.
 * i3 VLC window on all workspaces? Like PIP but fitted?
 * Anti theft / tracking / thief ID solution
+* Is there anything like a program menu in i3?
+* Encrypted FS and plausible deniability booting into other OS?
 
 Script all of the above.
 
