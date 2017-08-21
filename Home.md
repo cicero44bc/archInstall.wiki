@@ -84,6 +84,7 @@ The Btrfs default blocksize is 16KB. To use a larger blocksize for data/metadata
 * Encrypted FS and plausible deniability booting into other OS?
 * IRC client? IM workspace featuring FB Messenger, WhatsApp Web.
 * Mail Client
+* Emergency kill switch / kb combo / lock down
 
 Script all of the above.
 
