@@ -85,6 +85,7 @@ The Btrfs default blocksize is 16KB. To use a larger blocksize for data/metadata
 * IRC client? IM workspace featuring FB Messenger, WhatsApp Web.
 * Mail Client
 * Emergency kill switch / kb combo / lock down
+* Secure boot - https://wiki.archlinux.org/index.php/Secure_Boot
 
 Script all of the above.
 
