@@ -71,7 +71,7 @@ The Btrfs default blocksize is 16KB. To use a larger blocksize for data/metadata
 * vim
 * zsh
 * btrfs?
-* Battery performance tweaks
+* Battery performance tweaks - TLP? https://wiki.archlinux.org/index.php/TLP
 * GPU tweaks
 * All from https://wiki.archlinux.org/index.php/Dell_XPS_15_(9550)
 * http://snapper.io/
