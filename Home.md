@@ -88,6 +88,7 @@ The Btrfs default blocksize is 16KB. To use a larger blocksize for data/metadata
 * Emergency kill switch / kb combo / lock down
 * Secure boot - https://wiki.archlinux.org/index.php/Secure_Boot
 * Boot Tails and Kali
+* /tmp (and any others) ramdisk
 
 Script all of the above.
 
